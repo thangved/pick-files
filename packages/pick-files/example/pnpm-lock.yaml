@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       '@tailwindcss/vite':
-        specifier: ^4.1.13
+        specifier: ^4.1.18
         version: 4.3.5(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0))
       '@thangved/pick-files':
         specifier: ^1.0.7
