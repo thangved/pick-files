@@ -15,7 +15,7 @@ importers:
         specifier: ^1.0.7
         version: 1.0.10
       react:
-        specifier: ^19.1.1
+        specifier: ^19.2.0
         version: 19.3.1
       react-dom:
         specifier: ^19.2.0
